@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link href="Myicon.png" type="image/x-icon" rel="icon" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=person_4" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>YemVideo</title>
+</head>
+<body>
+  <style type="text/css">
+  html:focus-within {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: #121212;
+    padding-top: 40px;
+  }
+  header {
+    width: 100%;
+    height: 40px;
+    background: #202124;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 100;
+    transition: transform 0.35s ease;
+  }
+  header.hidden {
+    transform: translateY(-100%);
+  }
+  .categorie-container {
+    width: 100%;
+    height: 35px;
+    background: #202124;
+    overflow-x: auto;
+    position: fixed;
+    vertical-align: middle;
+    border: none;
+    border-bottom: 1px solid #303134;
+    left: 0;
+    top: 40px;
+    scrollbar-width: none;
+    z-index: 90;
+    display: flex;
+    transition: transform 0.35s ease;
+  }
+  .categorie-container.hidden {
+    transform: translateY(-100%);
+  }
+  footer {
+    width: 100%;
+    height: 40px;
+    position: fixed;
+    background: #1e1e1e;
+    bottom: 0px;
+    left: 0px;
+    z-index: 100;
+    border-top: 1px;
+  }
+  .logo {
+    width: 30px;
+    height: 20px;
+    background: red;
+    border-radius: 20%/20%;
+    text-align: center;
+    item-align: center;
+    justify-content: center;
+    display: flex;
+    vertical-align: middle;
+    align-items: center;
+    border-bottom: 1px #202124;
+    z-index: 100;
+  }
+  .logo-shape {
+    diaplay: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    cursor: pointer;
+    top: 10px;
+    transform: translate(0px, 10px);
+    justify-content: center;
+    virtical-align: middle;
+    align-items: center;
+    border-bottom: 1px #202124;
+    z-index: 100;
+  }
+  .pause-button {
+    display: flex;
+    gap: 2px;
+    z-index: 100;
+  }
+  .pause-bar {
+    width: 3px;
+    height: 10px;
+    background-color: white;
+  }
+  .Title {
+    top: -5%;
+    left: 9%;
+    font-size: 20px;
+    position: fixed;
+  }
+  #person {
+    transform: translate(370px, -13px);
+    color: #428bca;
+    font-size: 33px;
+    position: relative;
+    top: -5px;
+    right: 20px;
+  }
+  .vid-box {
+    width: 100%;
+    height: 230px;
+    background: #404242;
+    position: absolute;
+    border: none;
+    left: 0;
+    margin-top: 0;
+  } 
+  .categories {
+    width: 60px;
+    height: 30px;
+    background: #121212;
+    border-radius: 5px;
+    text-align: center;
+    color: #9aa0a6;
+    margin-left: 10px;
+    font-size: 10px;
+    vertical-align: middle;
+    items-align: center;
+    border: none;
+    min-width: 60px;
+    white-space: nowrap;
+  }
+  .categorie-container::-webkit-scrollbar {
+    display: none;
+  }
+  .categories:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+    border: 1px solid #303134;
+  }
+  video {
+    width: 100%;
+    height: 230px;
+    position: relative;
+    left: 0;
+  }
+  .vid-info {
+    width: 95%;
+    height: 60px;
+    background: #121212;
+    border: none;
+    border-bottom: 1px solid #303134;
+    padding: 10px;
+    position: relative;
+    left: 0;
+    color: #9aa0a6;
+    font-size: 17px;
+  }
+  cont-box {
+    width: 100%;
+    height: auto;
+    background-color: #121212;
+    position: absolute;
+    left: 0;
+  }
+  @media screen and (min-width: 500px) {
+  #person {
+    right: -630px;
+  }
+  .Title {
+    left: 35px;
+  }
+    .vid-info {
+      height: 40px;
+  }
+  body {
+    padding-top: 75px;
+  }
+  }
+  </style>
+  <header id="header">
+    <div class="logo-shape">
+      <div class="logo">
+      <div class="pause-button">
+        <div class="pause-button">
+          <div class="pause-bar"></div>
+          <div class="pause-bar"></div>
+        </div>
+      </div>
+      </div>
+      <div class="Title">
+      <span style="color: black">Yem<span style="color: #ff4d4d">Video</span>
+      </div>
+      </div>
+      <a href="welcome.html">
+      <span class="material-symbols-outlined" id="person">
+person_4
+</span>
+      </a>
+</span>
+  </header>
+  <!-- Categories -->
+  <div class="categorie-container" id="categories">
+    <button class="categories">For You</button>
+    <button class="categories">Learn</button>
+    <button class="categories">memes</button>
+    <button class="categories">Work</button>
+    <button class="categories">Discover</button>
+    <button class="categories">YemChat</button>
+    <button class="categories">Ask</button>
+    <button class="categories">ChatApp</button>
+    <button class="categories" contenteditable="return false">Quran</button>
+  </div>
+<br><br>
+<div class="cont-box">
+  <div class="vid-box">
+    <video name="YemVideoes first video"></video>
+    <div class="vid-info"> Hello</div>
+  </div>
+  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+  <div class="cont-box">
+  <div class="vid-box">
+    <video name="YemVideoes first video"></video>
+    <div class="vid-info"> Hello</div>
+  <div class="cont-box">
+  <div class="vid-box">
+    <img name="YemVideoes first video"></video>
+    <div class="vid-info" src=" https://www.google.com/imgres?imgurl=https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s%3D612x612%26w%3D0%26k%3D20%26c%3DA63koPKaCyIwQWOTFBRWXj_PwCrR4cEoOw2S9Q7yVl8%3D&imgrefurl=https://www.istockphoto.com/stock-photos/nature-and-landscapes&h=384&w=612&tbnid=oa7_1poSvrt70M&source=sa.im&usg=AI4_-kSFQhHzC0h8Y2eIIKWevAhsq6XHcQ&vet=1&docid=X6uSSfn9NLQBqM"> Hello</div>
+      <div class="cont-box">
+  <div class="vid-box">
+    <video name="YemVideoes first video"></video>
+    <div class="vid-info"> Hello</div>
+  </div>
+  <footer></footer>
+
+<script type="text/javascript">
+  // YouTube-like scroll effect for header and categories
+  (function() {
+    let lastScrollY = window.scrollY;
+    const header = document.getElementById("header");
+    const categories = document.getElementById("categories");
+    let isHidden = false;
+    let scrollTimeout;
+    const scrollThreshold = 60;
+
+    function handleScroll() {
+      const currentScrollY = window.scrollY;
+      
+      // Clear any existing timeout
+      clearTimeout(scrollTimeout);
+      
+      // Determine scroll direction and apply effects
+      if (currentScrollY > lastScrollY && currentScrollY > scrollThreshold) {
+        // Scrolling down - hide both header and categories
+        if (!isHidden) {
+          header.classList.add("hidden");
+          categories.classList.add("hidden");
+          isHidden = true;
+        }
+      } else if (currentScrollY < lastScrollY) {
+        // Scrolling up - show both header and categories
+        if (isHidden) {
+          header.classList.remove("hidden");
+          categories.classList.remove("hidden");
+          isHidden = false;
+        }
+      }
+      
+      // Always show at the very top of the page
+      if (currentScrollY <= 10) {
+        header.classList.remove("hidden");
+        categories.classList.remove("hidden");
+        isHidden = false;
+      }
+      
+      lastScrollY = currentScrollY;
+      
+      // Show header if user stops scrolling near top
+      scrollTimeout = setTimeout(() => {
+        if (currentScrollY < 100 && isHidden) {
+          header.classList.remove("hidden");
+          categories.classList.remove("hidden");
+          isHidden = false;
+        }
+      }, 150);
+    }
+
+    // Add scroll event listener
+    window.addEventListener("scroll", handleScroll);
+    
+    // Initialize - make sure elements are visible on page load
+    window.addEventListener("load", function() {
+      header.classList.remove("hidden");
+      categories.classList.remove("hidden");
+    });
+  })();
+</script>
+
+</body>
+</html>
